@@ -1,7 +1,7 @@
 <samp>
 
 <p>
-  <img src="art/dot-pattern.gif" width="580" alt="Animated pattern of outlined and filled dots drifting across a black background">
+  <img src="art/dot-pattern.gif" width="1200" alt="Animated pattern of outlined and filled dots drifting across a black background">
 </p>
 
 backend // cloud // agents
